@@ -1,0 +1,85 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "PY",
+  "name": "Paraguay"
+ },
+ "at": "2026-12-07T01:15:55Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 84672,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 12007,
+   "bytes": 899725,
+   "south": -27.7101,
+   "north": -27.352
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 12078,
+   "bytes": 899784,
+   "south": -27.3521,
+   "north": -25.7993
+  },
+  {
+   "file": "places/part-0003.json",
+   "count": 12356,
+   "bytes": 899725,
+   "south": -25.7994,
+   "north": -25.4556
+  },
+  {
+   "file": "places/part-0004.json",
+   "count": 12812,
+   "bytes": 899774,
+   "south": -25.4557,
+   "north": -25.335
+  },
+  {
+   "file": "places/part-0005.json",
+   "count": 12641,
+   "bytes": 899729,
+   "south": -25.3351,
+   "north": -25.2839
+  },
+  {
+   "file": "places/part-0006.json",
+   "count": 12573,
+   "bytes": 899819,
+   "south": -25.284,
+   "north": -24.5114
+  },
+  {
+   "file": "places/part-0007.json",
+   "count": 10205,
+   "bytes": 740623,
+   "south": -24.5108,
+   "north": -19.2876
+  }
+ ],
+ "bytes": 6139179,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "count": 8634,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 8634,
+    "bytes": 623608,
+    "south": -27.6144,
+    "north": -19.2876
+   }
+  ],
+  "bytes": 623608,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+ },
+ "repository": "civic-perks-osm-py",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 9813
+}
