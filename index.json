@@ -4,82 +4,91 @@
   "iso": "PY",
   "name": "Paraguay"
  },
- "at": "2026-12-07T01:15:55Z",
+ "at": "2026-12-23T11:28:42Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 84672,
+ "count": 84747,
  "parts": [
   {
    "file": "places/part-0001.json",
-   "count": 12007,
-   "bytes": 899725,
+   "count": 12009,
+   "bytes": 899768,
    "south": -27.7101,
-   "north": -27.352
+   "north": -27.3522
   },
   {
    "file": "places/part-0002.json",
-   "count": 12078,
-   "bytes": 899784,
-   "south": -27.3521,
-   "north": -25.7993
+   "count": 12080,
+   "bytes": 899768,
+   "south": -27.3523,
+   "north": -25.802
   },
   {
    "file": "places/part-0003.json",
-   "count": 12356,
-   "bytes": 899725,
-   "south": -25.7994,
-   "north": -25.4556
+   "count": 12352,
+   "bytes": 899778,
+   "south": -25.802,
+   "north": -25.4564
   },
   {
    "file": "places/part-0004.json",
-   "count": 12812,
-   "bytes": 899774,
-   "south": -25.4557,
-   "north": -25.335
+   "count": 12814,
+   "bytes": 899726,
+   "south": -25.4565,
+   "north": -25.3352
   },
   {
    "file": "places/part-0005.json",
-   "count": 12641,
-   "bytes": 899729,
-   "south": -25.3351,
-   "north": -25.2839
+   "count": 12642,
+   "bytes": 899752,
+   "south": -25.3353,
+   "north": -25.284
   },
   {
    "file": "places/part-0006.json",
-   "count": 12573,
-   "bytes": 899819,
-   "south": -25.284,
-   "north": -24.5114
+   "count": 12574,
+   "bytes": 899733,
+   "south": -25.2841,
+   "north": -24.5316
   },
   {
    "file": "places/part-0007.json",
-   "count": 10205,
-   "bytes": 740623,
-   "south": -24.5108,
+   "count": 10276,
+   "bytes": 745827,
+   "south": -24.5317,
    "north": -19.2876
   }
  ],
- "bytes": 6139179,
+ "bytes": 6144352,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
   "count": 8634,
   "parts": [
    {
     "file": "cities/part-0001.json",
     "count": 8634,
-    "bytes": 623608,
+    "bytes": 623622,
     "south": -27.6144,
     "north": -19.2876
    }
   ],
-  "bytes": 623608,
-  "row": "[id, lat, lon, name, kind]",
-  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+  "bytes": 623622
+ },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-23T11:28:42Z",
+  "count": 3017,
+  "routes": 304,
+  "parts": 1,
+  "routeParts": 1,
+  "index": "transport/index.json"
  },
  "repository": "civic-perks-osm-py",
  "repositoryOf": 1,
  "repositoryIndex": 1,
- "cells": 9813
+ "cells": 9803
 }

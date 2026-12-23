@@ -4,8 +4,9 @@ The named places and the cities of **Paraguay** (PY), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 84,672 places in 7 part(s) of this repository
+- 84,747 places in 7 part(s) of this repository
 - 8,634 cities, towns, villages and hamlets in 1 file(s) under `cities/`
+- 3,017 transport stops and 304 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -60,7 +61,7 @@ The cities and towns this repository names — **23 cities**, **337 towns** and 
 | Atyrá | town | -25.2796 | -57.1708 |
 | Ayolas | town | -27.3899 | -56.8447 |
 | Bahía Negra | town | -20.2309 | -58.1691 |
-| Barrio La Amistad | town | -27.3378 | -55.8150 |
+| Barrio La Amistad | town | -27.3375 | -55.8153 |
 | Bela Vista | town | -22.1073 | -56.5317 |
 | Bella Vista | town | -27.0422 | -55.5771 |
 | Bella Vista | town | -22.1232 | -56.5133 |

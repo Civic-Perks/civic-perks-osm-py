@@ -1,0 +1,36 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "PY",
+  "name": "Paraguay"
+ },
+ "at": "2026-12-23T11:28:42Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 3017,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 3017,
+   "bytes": 297998,
+   "south": -27.5985,
+   "north": -20.2259
+  }
+ ],
+ "bytes": 297998,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 304,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 304,
+    "bytes": 81089
+   }
+  ],
+  "bytes": 81089,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}
